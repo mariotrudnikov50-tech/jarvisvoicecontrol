@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JARVIS Voice Control</string>
+    <string name="accessibility_description">Omogućuje glasovne naredbe za navigaciju i radnje na ekranu koje korisnik zatraži.</string>
+</resources>
